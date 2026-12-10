@@ -1,0 +1,8 @@
+ANN HOUSE PRICE PREDICTION - RESULTS
+========================================
+Test Loss (MSE): 0.2841
+MAE: 0.3472
+MSE: 0.2841
+RMSE: 0.5330
+R2 Score: 0.7832
+Epochs trained: 41
